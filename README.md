@@ -1,24 +1,22 @@
 # # 🏗️ Terraform-AWS-Acm
 
-[![OpsStation](https://img.shields.io/badge/Made%20by-OpsStation-blue?style=flat-square&logo=terraform)](https://www.opsstation.com)
+[![vikas](https://img.shields.io/badge/Made%20by-vikas-blue?style=flat-square&logo=terraform)]
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Terraform](https://img.shields.io/badge/Terraform-1.13%2B-purple.svg?logo=terraform)](#)
-[![CI](https://github.com/OpsStation/terraform-aws-ec2/actions/workflows/ci.yml/badge.svg)](https://github.com/OpsStation/terraform-aws-ec2/actions/workflows/ci.yml)
+[![CI](https://github.com/vikas/terraform-aws-ec2/actions/workflows/ci.yml/badge.svg)](https://github.com/chahalvikas2022/terraform-aws-ec2/actions/workflows/ci.yml)
 
-> 🌩️ **A production-grade, reusable AWS Ec2 module by [OpsStation](https://www.opsstation.com)**
+> 🌩️ **A production-grade, reusable AWS Ec2 module by [Vikas]**
 > Designed for reliability, performance, and security — following AWS networking best practices.
 ---
 
-## 🏢 About OpsStation
+## 🏢 About Vikas
 
-**OpsStation** delivers **Cloud & DevOps excellence** for modern teams:
+**Vikas** delivers **Cloud & DevOps excellence** for modern teams:
 - 🚀 **Infrastructure Automation** with Terraform, Ansible & Kubernetes
 - 💰 **Cost Optimization** via scaling & right-sizing
 - 🛡️ **Security & Compliance** baked into CI/CD pipelines
 - ⚙️ **Fully Managed Operations** across AWS, Azure, and GCP
 
-> 💡 Need enterprise-grade DevOps automation?
-> 👉 Visit [**www.opsstation.com**](https://www.opsstation.com) or email **hello@opsstation.com**
 
 ---
 
@@ -32,7 +30,7 @@
 - ✅ Allows **importing existing certificates** from external providers (e.g., GoDaddy, DigiCert)
 - ✅ Provides **certificate validation status outputs** and resource references
 - ✅ Automatically applies **standardized tagging and naming conventions** via the **Labels module**
-- ✅ Fully compatible with other **OpsStation Terraform modules** for networking and security automation
+- ✅ Fully compatible with other **Vikas Terraform modules** for networking and security automation
 
 ---
 
@@ -41,10 +39,10 @@
 
 ```hcl
 module "acm" {
-  source                    = "git::https://github.com/opsstation/terraform-aws-acm.git?ref=v1.0.0"
+  source                    = "git::https://github.com/chahalvikas2022/terraform-aws-acm.git"
   name                      = "certificate"
   environment               = "test"
-  domain_name               = "opsstation.com"
+  domain_name               = "vikas.com"
   subject_alternative_names = ["*.${local.domain}", "www.${local.domain}"]
 }
 ```
@@ -52,12 +50,12 @@ module "acm" {
 ## Example: generate-certificate-email
 ```hcl
 module "acm" {
-  source                    = "git::https://github.com/opsstation/terraform-aws-acm.git?ref=v1.0.0"
+  source                    = "git::https://github.com/chahalvikas2022/terraform-aws-acm.git"
   name                      = "certificate"
   environment               = "test"
   validate_certificate      = false
-  domain_name               = "opsstation.com"
-  subject_alternative_names = ["www.opsstation.com"]
+  domain_name               = "vikas.com"
+  subject_alternative_names = ["www.vikas.com"]
   validation_method         = "EMAIL"
 }
 ```
@@ -65,7 +63,7 @@ module "acm" {
 ## Example: import-certificate
 ```hcl
 module "acm" {
-  source             = "git::https://github.com/opsstation/terraform-aws-acm.git?ref=v1.0.0"
+  source             = "git::https://github.com/chahalvikas2022/terraform-aws-acm.git"
   name               = "certificate"
   environment        = "test"
   import_certificate = true
@@ -94,5 +92,5 @@ module "acm" {
 
 ---
 
-### 💙 Maintained by [OpsStation](https://www.opsstation.com)
-> OpsStation — Simplifying Cloud, Securing Scale.
+### 💙 Maintained by [vikas]
+> vikas — Simplifying Cloud, Securing Scale.
